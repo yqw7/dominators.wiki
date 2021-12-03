@@ -9,7 +9,7 @@
 
 ## Project Submission Guide
 (Night before submission date)
-*Complete tasks and all commits / pull requests by 5:00
-*Check for bugs and ensure the webpage is ready by 6:00
-*Deploy website using Raspberry Pi by 7:00
-*Resolve Scrum Board and make sure Issues are organized in their appropriate columns by 8:00
+* Complete tasks and all commits / pull requests by 5:00
+* Check for bugs and ensure the webpage is ready by 6:00
+* Deploy website using Raspberry Pi by 7:00
+* Resolve Scrum Board and make sure Issues are organized in their appropriate columns by 8:00
