@@ -1,1 +1,1 @@
-This is a database. 
+Databases are collections of data that are stored in the computer. This data can then be accessed for later use. Some examples of databases are creating new classes to contain information. Obviously, databases are helpful for holding information. In addition to that, they are helpful to create asynchronous operations and updating pages. They allow the page to update without page refreshing and allow things to load without waiting for a result. 
