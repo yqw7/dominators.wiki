@@ -29,7 +29,8 @@ There will be a guide created to assist non deployment managers in updating the 
 * sudo reboot
 
 # Nginx config file
-" " " server {
+'''
+ server {
 
     server_name www.delp.rocks;
 
@@ -69,7 +70,8 @@ server {
     return 404; # managed by Certbot
 
 
-} " " "
+} 
+'''
 
 # Service File
 
