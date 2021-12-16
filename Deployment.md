@@ -74,7 +74,7 @@ server {
 ```
 
 # Service File
-
+```
 [Unit]
 Description=Gunicorn instance to serve delp web project
 After=network.target
@@ -89,3 +89,4 @@ Restart=always
 
 [Install]
 WantedBy=multi-user.target
+```
