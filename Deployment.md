@@ -9,7 +9,7 @@ The website will be updated when a groupmate asks to, significantly large change
 
 There will be a guide created to assist non deployment managers in updating the website if the deployment manager is unavailable.
 
-#To Update
+# To Update
 remote into home pc using parsec.
 
 open remote desktop on home pc
