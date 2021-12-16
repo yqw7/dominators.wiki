@@ -71,4 +71,19 @@ server {
 
 }
 
-# 
+# Service File
+
+[Unit]
+Description=Gunicorn instance to serve delp web project
+After=network.target
+
+[Service]
+User=pi
+Group=www-data
+WorkingDirectory=/home/pi/dominators
+Environment="PATH=/home/pi/dominators/delp/bin"
+ExecStart=/home/pi/dominators/delp/bin/gunicorn -w 3 --bind unix:delp.sock -m 007 main:app
+Restart=always
+
+[Install]
+WantedBy=multi-user.target
