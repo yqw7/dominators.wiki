@@ -12,7 +12,7 @@ There will be a guide created to assist non deployment managers in updating the 
 # To Update
 remote into home pc using parsec.
 
-open remote desktop on home pc
+open remote desktop on home pc and put in ip 10.0.0.99
 
 log into pi using remote desktop (usr:"pi" pass:"raspberry")
 
@@ -28,4 +28,47 @@ cd
 
 sudo reboot
 
-#Nginx config file
+# Nginx config file
+server {
+
+    server_name www.delp.rocks;
+
+
+
+    location / {
+
+        include proxy_params;
+
+        proxy_pass http://unix:/home/pi/dominators/delp.sock;
+
+    }
+
+
+    listen [::]:443 ssl ipv6only=on; # managed by Certbot
+    listen 443 ssl; # managed by Certbot
+    ssl_certificate /etc/letsencrypt/live/www.delp.rocks/fullchain.pem; # managed by Certbot
+    ssl_certificate_key /etc/letsencrypt/live/www.delp.rocks/privkey.pem; # managed by Certbot
+    include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot
+    ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem; # managed by Certbot
+
+}
+
+
+server {
+    if ($host = www.delp.rocks) {
+        return 301 https://$host$request_uri;
+    } # managed by Certbot
+
+
+
+    listen 80;
+
+    listen [::]:80;
+
+    server_name www.delp.rocks;
+    return 404; # managed by Certbot
+
+
+}
+
+# 
