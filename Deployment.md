@@ -10,26 +10,26 @@ The website will be updated when a groupmate asks to, significantly large change
 There will be a guide created to assist non deployment managers in updating the website if the deployment manager is unavailable.
 
 # To Update
-remote into home pc using parsec.
+* remote into home pc using parsec.
 
-open remote desktop on home pc and put in ip 10.0.0.99
+* open remote desktop on home pc and put in ip 10.0.0.99
 
-log into pi using remote desktop (usr:"pi" pass:"raspberry")
+* log into pi using remote desktop (usr:"pi" pass:"raspberry")
 
-open terminal in raspi
+* open terminal in raspi
 
-type in following order
+* type in following order
 
-cd ~/dominators
+* cd ~/dominators
 
-git pull
+* git pull
 
-cd
+* cd
 
-sudo reboot
+* sudo reboot
 
 # Nginx config file
-server {
+""" server {
 
     server_name www.delp.rocks;
 
@@ -69,7 +69,7 @@ server {
     return 404; # managed by Certbot
 
 
-}
+} """
 
 # Service File
 
