@@ -5,3 +5,4 @@ Welcome to the dominators wiki Home page! In this page you will find links to re
 * [Scrum Board Policy](https://github.com/yqw7/dominators/wiki/Scrum-Board-Policy)
 * [Work Schedule Policy](https://github.com/yqw7/dominators/wiki/Work-Schedule---Policy)
 * [Databases](https://github.com/yqw7/dominators/wiki/Databases)
+* [Contributing Guidelines](https://github.com/yqw7/dominators/wiki/Contributing-Guidelines)
