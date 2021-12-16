@@ -8,3 +8,24 @@ if the website goes down, I will be able to remote into the Pi, and if this solu
 The website will be updated when a groupmate asks to, significantly large changes are made, and multiple times a week.
 
 There will be a guide created to assist non deployment managers in updating the website if the deployment manager is unavailable.
+
+#To Update
+remote into home pc using parsec.
+
+open remote desktop on home pc
+
+log into pi using remote desktop (usr:"pi" pass:"raspberry")
+
+open terminal in raspi
+
+type in following order
+
+cd ~/dominators
+
+git pull
+
+cd
+
+sudo reboot
+
+#Nginx config file
