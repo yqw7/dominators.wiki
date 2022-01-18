@@ -1,3 +1,5 @@
+https://replit.com/@nicm21/Python-Hello-Series#procedury.py
+
 - [ ] Binary/Hexadecimal, Bit, Nibble, Byte
 * 
 - [ ] Data, Data Abstractio
