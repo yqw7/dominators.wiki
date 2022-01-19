@@ -2,7 +2,7 @@ https://replit.com/@nicm21/Python-Hello-Series#procedury.py
 
 - [x] Binary/Hexadecimal, Bit, Nibble, Byte
 * 
-- [x] Data, Data Abstractio
+- [x] Data, Data Abstraction
 * 
 - [x] Lossless/Lossy Compression
 * 
