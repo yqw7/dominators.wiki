@@ -3,7 +3,7 @@ https://replit.com/@nicm21/Python-Hello-Series#procedury.py
 - [x] Binary/Hexadecimal, Bit, Nibble, Byte
 * 
 - [x] Data, Data Abstraction
-* ```sadkjsfaksdfj```
+* `
 - [x] Lossless/Lossy Compression
 * 
 - [x] Metadata
@@ -25,6 +25,6 @@ https://replit.com/@nicm21/Python-Hello-Series#procedury.py
 - [x] OOP, Class, Attribute, Method, Object
 *
 - [x] CRUD
-* 
+*
 - [x] Sort, Search-Linear/Binary
 * 
