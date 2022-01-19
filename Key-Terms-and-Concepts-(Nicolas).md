@@ -1,30 +1,30 @@
 https://replit.com/@nicm21/Python-Hello-Series#procedury.py
 
-- [ ] Binary/Hexadecimal, Bit, Nibble, Byte
+- [x] Binary/Hexadecimal, Bit, Nibble, Byte
 * 
-- [ ] Data, Data Abstractio
+- [x] Data, Data Abstractio
 * 
-- [ ] Lossless/Lossy Compression
+- [x] Lossless/Lossy Compression
 * 
-- [ ] Metadata
+- [x] Metadata
 * 
-- [ ] Computer Network, Parallel/Distributed computing
+- [x] Computer Network, Parallel/Distributed computing
 * 
-- [ ] Protocol, TCP/IP, HTTP, GET, POST
+- [x] Protocol, TCP/IP, HTTP, GET, POST
 * 
-- [ ] Library, Dependencies, Import
+- [x] Library, Dependencies, Import
 * 
-- [ ] Web API, REST, FETCH, Async, Request, Response
+- [x] Web API, REST, FETCH, Async, Request, Response
 * 
-- [ ] Blueprints
+- [x] Blueprints
 * 
-- [ ] MVC
+- [x] MVC
 * 
-- [ ] Code Sequence, Procedures/Functions, Procedural Abstraction
+- [x] Code Sequence, Procedures/Functions, Procedural Abstraction
 * 
-- [ ] OOP, Class, Attribute, Method, Object
+- [x] OOP, Class, Attribute, Method, Object
+*
+- [x] CRUD
 * 
-- [ ] CRUD
-* 
-- [ ] Sort, Search-Linear/Binary
+- [x] Sort, Search-Linear/Binary
 * 
