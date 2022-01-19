@@ -15,7 +15,7 @@ https://replit.com/@nicm21/Python-Hello-Series#procedury.py
 - [x] Library, Dependencies, Import
 * 
 - [x] Web API, REST, FETCH, Async, Request, Response
-* 
+* ![image](https://user-images.githubusercontent.com/89167131/150210937-d0889c08-76f3-4d5c-95d6-68a8a4535ac4.png)
 - [x] Blueprints
 * 
 - [x] MVC
