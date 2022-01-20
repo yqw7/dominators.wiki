@@ -18,7 +18,7 @@
 
 | Computer Network | Parallel Computing | Distributed Computing | 
 | -----------  | ----------- | ----------- | 
-|              |             |             |   
+| Consists of 2 or more computers and share data/resources with each other | Parallel computing/processing uses multiple processors to complete a task  | Distributed computing uses multiple computers to process code |   
 
 | Protocol | TCP/IP | HTTP | GET | POST | 
 | -----------  | ----------- | ----------- | ----------- | ----------- |
