@@ -41,7 +41,11 @@ function toggleInfo() {
 
 | Metadata | 
 | -----------  | 
-| Data about data. In other words, data embedded within a file to provide more info about this file |     
+| Data about data. In other words, data embedded within a file to provide more info about this file |    
+
+| Example: |
+| ---------- |
+| https://github.com/yqw7/dominators/blob/main/static/metadata_webpage.png?raw=true | 
 
 | Computer Network | Parallel Computing | Distributed Computing | 
 | -----------  | ----------- | ----------- | 
