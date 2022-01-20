@@ -38,6 +38,7 @@ https://replit.com/@nicm21/Python-Hello-Series#procedury.py
    - Response: Using the request output the requested data back to the webpage
 - [x] **Blueprints**
 * Blueprints: Tool to organize app routes and name them specifically
+![image](https://user-images.githubusercontent.com/89167131/150303596-d68f85ce-25b3-4330-aa51-bd3665aff74b.png)
 - [x] **MVC**
 * MVC: Model-view-controller, is a software design pattern that separates the user-interface from the data from the application logic.
 - [x] **Code Sequence, Procedures/Functions, Procedural Abstraction**
