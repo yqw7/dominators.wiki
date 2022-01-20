@@ -6,6 +6,7 @@ https://replit.com/@nicm21/Python-Hello-Series#procedury.py
    - Nibble: 4-bit or half-byte binary unit used in computer technology 
    - Byte: 8-bit or 2-nibble binary unit used in computer technology 
 * Hexadecimal: Hexadecimal is a base 16 decimal system used to represent 4 bits of binary data in a more readable form for humans
+![image](https://user-images.githubusercontent.com/89167131/150307461-c91f0328-7773-44a3-b06b-55de4bf47df3.png)
 - [x] **Data, Data Abstraction**
 * Data: In computing, data is information that is efficient in movement or processing (text, numbers, etc.).
 * Data Abstraction: Data abstraction is a process of hiding irrelevant information in order to reduce complexity and focus on relevant information. An example of abstraction is the grouping and translation of bits into information like numbers, characters, and colors.
