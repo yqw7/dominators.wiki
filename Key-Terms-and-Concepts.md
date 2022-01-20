@@ -22,7 +22,7 @@
 
 | Protocol | TCP/IP | HTTP | GET | POST | 
 | -----------  | ----------- | ----------- | ----------- | ----------- |
-| Tells computers how to use data (like how JPG tells a computer that it is an image) | Transmission Control Protocol establishes a connection between the host and destination, splits the data into parts, reassembles the data,  and doesn't end connection until transfer is complete | Hypertext Transfer Protocol is used to tell a web browser how to connect and communicate with a web server | GET is a way for a web browser to request information from a web server | POST is the opposite in Get in which it sends information from a web browser to a web server |
+| Tells computers how to use data (like how JPG tells a computer that it is an image) | **T**ransmission **C**ontrol **P**rotocol establishes a connection between the host and destination, splits the data into parts, reassembles the data,  and doesn't end connection until transfer is complete | **H**ypertext **T**ransfer **P**rotocol is used to tell a web browser how to connect and communicate with a web server | GET is a way for a web browser to request information from a web server | POST is the opposite in Get in which it sends information from a web browser to a web server |
 
 | Library | Dependencies | Import | 
 | -----------  | ----------- | ----------- | 
@@ -30,7 +30,7 @@
 
 | Web API | REST | FETCH | Async | Request | Response |
 | -----------  | ----------- | ----------- | ----------- | ----------- | ---------- |
-|              |             |             |             |             |            |
+| Web **A**pplication **P**rogram **I**nterface allows an application to talk to another application | **Re**presentational **S**tate **T**ransfer is a way computers on the internet  define standards for communication |             |             |             |            |
 
 | Blueprints | 
 | -----------  | 
