@@ -6,15 +6,15 @@
 
 | Data | Data Abstraction | 
 | -----------  | ----------- | 
-|              |             |   
+| Data is an input or output of an application and is stored in or used by a computer | Simplifies code by deleting unnecessary details and makes the data easier to understand/use |   
 
 | Lossless | Lossy | 
 | -----------  | ----------- | 
-|              |             |   
+| A type of data compression that allows the data to be perfectly reconstructed   | A type of data compression that discards certain data from the original file that is deemed unnecessary |   
 
 | Metadata | 
 | -----------  | 
-|              |     
+| Data about data. In other words, data embedded within a file to provide more info about this file |     
 
 | Computer Network | Parallel Computing | Distributed Computing | 
 | -----------  | ----------- | ----------- | 
