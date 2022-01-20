@@ -51,6 +51,10 @@ function toggleInfo() {
 | -----------  | ----------- | ----------- | 
 | Consists of 2 or more computers and share data/resources with each other | Parallel computing/processing uses multiple processors to complete a task  | Distributed computing uses multiple computers to process code |   
 
+| Example: |
+| -------- |
+| ![](https://www.oreilly.com/library/view/distributed-computing-in/9781787126992/assets/e1153739-f551-4f1f-a44a-8effcd193099.png) |
+
 | Protocol | TCP/IP | HTTP | GET | POST | 
 | -----------  | ----------- | ----------- | ----------- | ----------- |
 | Tells computers how to use data (like how JPG tells a computer that it is an image) | **T**ransmission **C**ontrol **P**rotocol establishes a connection between the host and destination, splits the data into parts, reassembles the data,  and doesn't end connection until transfer is complete | **H**ypertext **T**ransfer **P**rotocol is used to tell a web browser how to connect and communicate with a web server | GET is a way for a web browser to request information from a web server | POST is the opposite in Get in which it sends information from a web browser to a web server |
