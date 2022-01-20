@@ -63,7 +63,7 @@ function toggleInfo() {
 
 | Protocol | TCP/IP | HTTP | GET | POST | 
 | -----------  | ----------- | ----------- | ----------- | ----------- |
-| Tells computers how to use data (like how JPG tells a computer that it is an image) | **T**ransmission **C**ontrol **P**rotocol establishes a connection between the host and destination, splits the data into parts, reassembles the data,  and doesn't end connection until transfer is complete | **H**ypertext **T**ransfer **P**rotocol is used to tell a web browser how to connect and communicate with a web server | GET is a way for a web browser to request information from a web server | POST is the opposite in Get in which it sends information from a web browser to a web server |
+| Tells computers how to use data (like how JPG tells a computer that it is an image) | **T**ransmission **C**ontrol **P**rotocol establishes a connection between the host and destination, splits the data into parts, reassembles the data,  and doesn't end connection until transfer is complete | **H**ypertext **T**ransfer **P**rotocol is used to tell a web browser how to connect and communicate with a web server | GET is a way for a web browser to request information from a web server | POST is the opposite of GET in which it sends information from a web browser to a web server |
 
 | Example: |
 | -------- |
