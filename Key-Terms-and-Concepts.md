@@ -17,7 +17,8 @@
 | Data is an input or output of an application and is stored in or used by a computer | Simplifies code by deleting unnecessary details and makes the data easier to understand/use |   
 
 Example:
- ``` function toggleInfo() {
+ ``` 
+function toggleInfo() {
         const a = document.getElementById("checkboxA");
         
         <!-- Binary -->
@@ -25,7 +26,9 @@ Example:
             document.getElementById("binary").innerHTML = 'Binary is the building block of computer software. Binary consists of 0 and 1, representing off and on respectively'
         } else {
             document.getElementById("binary").innerHTML = ''
-        }  ``` 
+        } 
+```
+
 
 | Lossless | Lossy | 
 | -----------  | ----------- | 
