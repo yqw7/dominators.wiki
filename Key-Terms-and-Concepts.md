@@ -167,17 +167,49 @@ def calissa():
 | -----------  | 
 | **Model** **V**iew **C**ontroller is an easy way to understand how websites handle user interactions |     
 
+| Example: |
+| -------- | 
+| <img src="https://github.com/yqw7/dominators/blob/main/static/MVC%20Example.png?raw=true" width= "300px" height= "600px"/>
+
 ### Code Sequence, Procedures/Functions, Procedural Abstraction 
 
 | Code Sequence | Procedures/Functions | Procedural Abstraction | 
 | -----------  | ----------- | ----------- | 
 | The order in which a program runs code | A procedure, is called to preform a task. A function is called to preform a task and returns an output | A detailed description of how we want a program to function so that it can be easily understood and modified accordingly |
 
+Example:
+```
+def programA ():
+  a = 1
+  while (a < 11):
+    print(a)
+    a = a + 1
+programA()
+```
+
 ### OOP, Class, Attribute, Method, Object
 
 | OOP | Class | Attribute | Method | Object | 
 | -----------  | ----------- | ----------- | ----------- | ----------- |
 | **O**bject **O**riented **P**rogramming allows items to contain classes and objects | Written by a programmer in a defined structure that sets properties and methods common to all | Modifiable pieces of data that show more info about an object or class | A procedure associated with a message and an object, it is part of an object | A variable, data structure, function, or method that has a specific identity and behavior | 
+
+Example:
+```
+<div class="box py-lg-3 bg-light">
+        <div class="slideshow-container">
+            <div class="mySlides">
+                <img src="https://github.com/yqw7/dominators/blob/main/static/apcspphotos/Screen%20Shot%202022-01-13%20at%209.49.00%20PM.png?raw=true" style="width:800px; height:450px;">
+            </div>
+
+            <div class="mySlides">
+                <img src="https://github.com/yqw7/dominators/blob/main/static/apcspphotos/Screen%20Shot%202022-01-13%20at%209.49.41%20PM.png?raw=true" style="width:800px; height:450px;">
+            </div>
+
+            <div class="mySlides">
+                <img src="https://github.com/yqw7/dominators/blob/main/static/apcspphotos/Screen%20Shot%202022-01-13%20at%209.50.10%20PM.png?raw=true" style="width:800px; height:450px;">
+            </div>
+        </div>
+```
 
 ### CRUD
 
