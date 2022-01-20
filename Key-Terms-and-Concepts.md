@@ -45,7 +45,7 @@ function toggleInfo() {
 
 | Example: |
 | ---------- |
-| ![](https://github.com/yqw7/dominators/blob/main/static/metadata_webpage.png?raw=true) | 
+| <img src="https://github.com/yqw7/dominators/blob/main/static/metadata_webpage.png?raw=true" /> | 
 
 | Computer Network | Parallel Computing | Distributed Computing | 
 | -----------  | ----------- | ----------- | 
