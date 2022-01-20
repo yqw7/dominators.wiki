@@ -8,7 +8,7 @@
 
 |Example:|
 | ------- | 
-|![](https://github.com/yqw7/dominators/blob/main/static/BinaryExample.png?raw=true)| 
+| ![](https://github.com/yqw7/dominators/blob/main/static/metadata_webpage.png?raw=true) | 
 
 ## Data and Data Abstraction
 
