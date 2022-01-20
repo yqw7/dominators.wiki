@@ -53,5 +53,5 @@
 | **C**reate, **R**ead, **U**pdate, **D**elete are the base instructions for all files |  
 
 | Sort | Search-Linear | Search-Binary |
-| -----------  | ----------- |
+| -----------  | ----------- | ---------- |
 | The process of organizing a dataset to a desired order | Linear search will search through each item one by one. This can take a while to find desired item if the list is long | Jumps to the middle of a dataset and creates two bounds, it then searches one of the bounds by finding the middle of that bound. This continues until the desired item is found |
