@@ -15,24 +15,42 @@ https://replit.com/@nicm21/Python-Hello-Series#procedury.py
 - [x] **Metadata**
 * Metadata is data about data. For example, metadata for a file would be date created, file size, etc. as it is data that provides information about other data.
 - [x] **Computer Network, Parallel/Distributed computing**
-* Computer Network:
-* Parallel computing:
-* Distributed computing:
+* Computer Network: Interconnected computing devices that communicate to exchange data between each other.
+* Parallel computing: Computing on a single device of multiple tasks at the same time to increase efficiency
+* Distributed computing: Computing on multiple devices to complete a single task efficiently
 - [x] **Protocol, TCP/IP, HTTP, GET, POST**
-* 
+* Protocol: Used in object-oriented programming that sets rules that allow devices to communicate with one another.
+* TCP/IP: Transmission Control Protocol/Internet Protocol, a set of communication protocols used to connect network devices on the internet. IP addresses act as the route for the exchange of data.
+* HTTP: Hypertext Transfer Protocol is a protocol which allows users to interact with websites through client and server data exchanges.
+* GET: Protocol to request data from a website
+* POST: Protocol which takes user inputs and sends the data to the server to be used. 
 - [x] **Library, Dependencies, Import**
-* 
+* Library: Collections of prewritten code / functions / procedures that can be used to optimize a task.
+* Dependencies: An essential library for the code to run (piece of code relies on another to run)
+* Import: An import is when you call upon a specific library to extract data from it to be used in your code.
 - [x] **Web API, REST, FETCH, Async, Request, Response**
-* 
+* Web API:
+* REST:
+* FETCH:
+* Async:
+* Request:
+* Response:
 - [x] **Blueprints**
-* 
+* Blueprints: Tool to organize app routes and name them specifically
 - [x] **MVC**
-* 
+* MVC: Model-view-controller, is a software design pattern that separates the user-interface from the data from the application logic.
 - [x] **Code Sequence, Procedures/Functions, Procedural Abstraction**
-* 
+* Code Sequence:
+* Procedures/Functions:
+* Procedural Abstraction:
 - [x] **OOP, Class, Attribute, Method, Object**
-*
+* OOP: Object-oriented programming, programming system that relies on classes and objects which can contain data or code.
+* Class: Code template for creating objects in OOP using parameters 
+* Attribute: A property of a class or object that stores data
+* Method: Procedure associated with a message and an object. Defines the behavior of an object.
+* Object: An object consists of methods and attributes that are the units of code for the process.
 - [x] **CRUD**
 * Stands for Create, Read, Update, and Delete which refers to operations that can be performed on stored data within a database
 - [x] **Sort, Search-Linear/Binary**
-* 
+* Sort: Rearrange data within a list or array based on given parameters
+* Search-Linear/Binary: Methods for searching and deriving data from a list. Linear is a sequential search (one by one), while binary finds the middle element until the element is matched with the desired one.
