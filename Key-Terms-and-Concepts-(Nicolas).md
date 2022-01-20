@@ -40,9 +40,9 @@ https://replit.com/@nicm21/Python-Hello-Series#procedury.py
 - [x] **MVC**
 * MVC: Model-view-controller, is a software design pattern that separates the user-interface from the data from the application logic.
 - [x] **Code Sequence, Procedures/Functions, Procedural Abstraction**
-* Code Sequence:
-* Procedures/Functions:
-* Procedural Abstraction:
+* Code Sequence: Basic algorithm where steps are carried out and completed in a specific order to reach a desired goal.
+* Procedures/Functions: Block of code that is called to perform a task and return and output as a result
+* Procedural Abstraction: Understanding when to use a procedure and what it does but not completely understanding how it does it.
 - [x] **OOP, Class, Attribute, Method, Object**
 * OOP: Object-oriented programming, programming system that relies on classes and objects which can contain data or code.
    - Class: Code template for creating objects in OOP using parameters 
