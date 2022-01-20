@@ -63,7 +63,7 @@ function toggleInfo() {
 | -----------  | ----------- | ----------- | 
 | A collection of prewritten code (ex: functions) that a program can reference to make code easier to write and read | An item from a library or code that is required for another function or piece of code to run | A way to allow access to external code |  
 
-Example
+Example:
 ```
 # import "packages" from flask
 import requests
@@ -85,6 +85,22 @@ from crud.app_crud_api import app_crud_api
 | Web API | REST | FETCH | Async | Request | Response |
 | -----------  | ----------- | ----------- | ----------- | ----------- | ---------- |
 | Web **A**pplication **P**rogram **I**nterface allows an application to talk to another application | **Re**presentational **S**tate **T**ransfer is a way computers on the internet  define standards for communication | FETCH fetches data from an external source to be used by a program | Allows the rest of the program to run while the data is fetched to reduce loading times  | Sending a request to another computer for data  | Response by sending data requested by another computer  |
+
+Example: 
+```
+@app.route('/calissa/')
+def calissa():
+    url = "https://burgers1.p.rapidapi.com/burgers"
+
+    headers = {
+        'x-rapidapi-host': "burgers1.p.rapidapi.com",
+        'x-rapidapi-key': "d7c8c8031emshc7982f51947d6d4p19192fjsnc28f123f5152"
+    }
+
+    response = requests.request("GET", url, headers=headers)
+    text = response.json()
+    return render_template("calissa.html", text=text)
+```
 
 | Blueprints | 
 | -----------  | 
