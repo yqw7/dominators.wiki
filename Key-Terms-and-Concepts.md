@@ -1,6 +1,6 @@
 # Hassan and Calissa
 
-## Binary/Hexadecimal, Bit, Nibble, Byte
+### Binary/Hexadecimal, Bit, Nibble, Byte
 
 | Binary | Hexadecimal | Bit | Nibble | Byte | 
 | -----------  | ----------- | ----------- | ----------- | ----------- |
@@ -10,7 +10,7 @@
 | ------- | 
 | ![](https://github.com/yqw7/dominators/blob/main/static/BinaryExample.png?raw=true) | 
 
-## Data and Data Abstraction
+### Data and Data Abstraction
 
 | Data | Data Abstraction | 
 | -----------  | ----------- | 
@@ -29,7 +29,7 @@ function toggleInfo() {
         } 
 ```
 
-## Lossless and Lossy
+### Lossless and Lossy
 
 | Lossless | Lossy | 
 | -----------  | ----------- | 
@@ -39,6 +39,8 @@ function toggleInfo() {
 | -------- |
 | ![](https://github.com/yqw7/dominators/blob/main/static/lossless%20vs%20lossy.png?raw=true) |
 
+### Metadata
+
 | Metadata | 
 | -----------  | 
 | Data about data. In other words, data embedded within a file to provide more info about this file |    
@@ -46,6 +48,8 @@ function toggleInfo() {
 | Example: |
 | ---------- |
 | <img src="https://github.com/yqw7/dominators/blob/main/static/metadata_webpage.png?raw=true" width="400" height="300"/> | 
+
+### Computer Network, Parallel Computing, and Distributed Computing 
 
 | Computer Network | Parallel Computing | Distributed Computing | 
 | -----------  | ----------- | ----------- | 
@@ -55,9 +59,13 @@ function toggleInfo() {
 | -------- |
 | ![](https://www.oreilly.com/library/view/distributed-computing-in/9781787126992/assets/e1153739-f551-4f1f-a44a-8effcd193099.png) |
 
+### Protocol, TCP/IP, HTTP, GET, POST
+
 | Protocol | TCP/IP | HTTP | GET | POST | 
 | -----------  | ----------- | ----------- | ----------- | ----------- |
 | Tells computers how to use data (like how JPG tells a computer that it is an image) | **T**ransmission **C**ontrol **P**rotocol establishes a connection between the host and destination, splits the data into parts, reassembles the data,  and doesn't end connection until transfer is complete | **H**ypertext **T**ransfer **P**rotocol is used to tell a web browser how to connect and communicate with a web server | GET is a way for a web browser to request information from a web server | POST is the opposite in Get in which it sends information from a web browser to a web server |
+
+### Library, Dependencies, Import
 
 | Library | Dependencies | Import | 
 | -----------  | ----------- | ----------- | 
@@ -81,6 +89,7 @@ from aboutus import aboutus
 from crud.app_crud_api import app_crud_api
 
 ```
+### Web API, REST, FETCH, Async, Request, Response
 
 | Web API | REST | FETCH | Async | Request | Response |
 | -----------  | ----------- | ----------- | ----------- | ----------- | ---------- |
@@ -101,26 +110,37 @@ def calissa():
     text = response.json()
     return render_template("calissa.html", text=text)
 ```
+### Blueprints
 
 | Blueprints | 
 | -----------  | 
 | Reduces merge conflicts and organizes files | 
 
+### MVC
+
 | MVC | 
 | -----------  | 
 | **Model** **V**iew **C**ontroller is an easy way to understand how websites handle user interactions |     
+
+### Code Sequence, Procedures/Functions, Procedural Abstraction 
 
 | Code Sequence | Procedures/Functions | Procedural Abstraction | 
 | -----------  | ----------- | ----------- | 
 | The order in which a program runs code | A procedure, is called to preform a task. A function is called to preform a task and returns an output | A detailed description of how we want a program to function so that it can be easily understood and modified accordingly |
 
+### OOP, Class, Attribute, Method, Object
+
 | OOP | Class | Attribute | Method | Object | 
 | -----------  | ----------- | ----------- | ----------- | ----------- |
 | **O**bject **O**riented **P**rogramming allows items to contain classes and objects | Written by a programmer in a defined structure that sets properties and methods common to all | Modifiable pieces of data that show more info about an object or class | A procedure associated with a message and an object, it is part of an object | A variable, data structure, function, or method that has a specific identity and behavior | 
 
+### CRUD
+
 | CRUD | 
 | -----------  | 
 | **C**reate, **R**ead, **U**pdate, **D**elete are the base instructions for all files |  
+
+### Sort, Search-Linear, Search-Binary
 
 | Sort | Search-Linear | Search-Binary |
 | -----------  | ----------- | ---------- |
