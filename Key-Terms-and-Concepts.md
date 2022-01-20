@@ -169,7 +169,7 @@ def calissa():
 
 | Example: |
 | -------- | 
-| <img src="https://github.com/yqw7/dominators/blob/main/static/MVC%20Example.png?raw=true" width= "450px" height= "600px"/>
+| <img src="https://github.com/yqw7/dominators/blob/main/static/MVC%20Example.png?raw=true" width= "450px" height= "550px"/>
 
 ### Code Sequence, Procedures/Functions, Procedural Abstraction 
 
