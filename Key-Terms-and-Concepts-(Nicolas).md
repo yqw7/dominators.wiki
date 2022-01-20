@@ -1,4 +1,3 @@
-https://replit.com/@nicm21/Python-Hello-Series#procedury.py
 
 - [x] **Binary/Hexadecimal, Bit, Nibble, Byte**
 * Binary: Binary is a base 2 decimal (1s and 0s, on or off) system used and understood by computers
