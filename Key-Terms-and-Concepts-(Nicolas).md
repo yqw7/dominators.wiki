@@ -28,20 +28,7 @@ https://replit.com/@nicm21/Python-Hello-Series#procedury.py
 * Library: Collections of prewritten code / functions / procedures that can be used to optimize a task.
    - Dependencies: An essential library for the code to run (piece of code relies on another to run)
    - Import: An import is when you call upon a specific library to extract data from it to be used in your code.
-'''
-import requests
-from __init__ import app
-from redditapi import getRedditData
-from flask import Blueprint, render_template, request, url_for, redirect, jsonify, make_response, Flask
-from flask_restful import Api, Resource
-from crud.model import Users
-from __init__ import app
-#from wikipedia import requests
-from templates.nicolas.gameapi import api_bp
-from crud.app_crud import app_crud
-from aboutus import aboutus
-from crud.app_crud_api import app_crud_api
-'''
+![image](https://user-images.githubusercontent.com/89167131/150302654-48246089-700b-428c-a2b6-7c8b9092d003.png)
 - [x] **Web API, REST, FETCH, Async, Request, Response**
 * Web API: An API or collection of data that can be accessed through the web using the HTTP protocol
    - REST: Representation State Transfer (RESTful API) A web API which allows for interaction with RESTful web services
