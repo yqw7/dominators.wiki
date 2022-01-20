@@ -30,3 +30,12 @@
 * Code Sequence - a software analysis method that is used to identify structural units in code under a test 
 * Procedures/Functions - a specific block of code that is specifically meant to do something; is called upon later in other code 
 * Procedural Abstraction - process of making code easier to understand and read by adding procedures 
+* OOP - Object - Oriented Programming; programming form based on "objects" which can contain data and code 
+* Class - a defined structure to create an object; defines a set of properties and methods that are common to all objects of one type
+* Attribute - a changeable property or characteristic of a program that can be set to different values 
+* Method - procedure associated with a message or object 
+* Object - abstract data types that contain value 
+* CRUD - Create, Read, Update, Delete; four basic operations of databases and data storage 
+* Sort - algorithm that puts elements in a list in order; alphabetically and numerically 
+* Linear Search - searching through a list one item at a time from left to right
+* Binary Search - searching through a list by finding the middle of the list and then splitting the list into two boundaries. This is then repeated until the desired item is found 
