@@ -29,12 +29,12 @@ https://replit.com/@nicm21/Python-Hello-Series#procedury.py
 * Dependencies: An essential library for the code to run (piece of code relies on another to run)
 * Import: An import is when you call upon a specific library to extract data from it to be used in your code.
 - [x] **Web API, REST, FETCH, Async, Request, Response**
-* Web API:
-* REST:
-* FETCH:
-* Async:
-* Request:
-* Response:
+* Web API: An API or collection of data that can be accessed through the web using the HTTP protocol
+* REST: Representation State Transfer (RESTful API) A web API which allows for interaction with RESTful web services
+* FETCH: API method used in JavaScript to request from the network and load it into the HTTP website.
+* Async: Asynchronous, data that can be accessed without refreshing the webpage 
+* Request: User input sent to the server as parameters for specific data
+* Response: Using the request output the requested data back to the webpage
 - [x] **Blueprints**
 * Blueprints: Tool to organize app routes and name them specifically
 - [x] **MVC**
