@@ -53,8 +53,8 @@ https://replit.com/@nicm21/Python-Hello-Series#procedury.py
 '''import re
 
 
-class Palindrome:
-    # palindrome initializer method
+    class Palindrome:
+    palindrome initializer method
     def __init__(self, candidate):
         # input values
         self._candidate = candidate  # input string
