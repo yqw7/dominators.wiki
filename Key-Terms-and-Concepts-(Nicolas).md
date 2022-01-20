@@ -50,7 +50,7 @@ https://replit.com/@nicm21/Python-Hello-Series#procedury.py
    - Attribute: A property of a class or object that stores data
    - Method: Procedure associated with a message and an object. Defines the behavior of an object.
    - Object: An object consists of methods and attributes that are the units of code for the process.
-'''import re
+````import re
 
 class Palindrome:
     palindrome initializer method
@@ -113,7 +113,8 @@ class Palindrome:
     palindrome1 = Palindrome(word2)
 
     print(f"The word {word1} = {palindrome.isPalindrome}")
-    print(f"The word {word2} = {palindrome1.isPalindrome}")'''
+    print(f"The word {word2} = {palindrome1.isPalindrome}")
+```
 
 - [x] **CRUD**
 * Stands for Create, Read, Update, and Delete which refers to operations that can be performed on stored data within a database
