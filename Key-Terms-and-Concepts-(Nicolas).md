@@ -52,8 +52,7 @@ https://replit.com/@nicm21/Python-Hello-Series#procedury.py
    - Object: An object consists of methods and attributes that are the units of code for the process.
 '''import re
 
-
-    class Palindrome:
+class Palindrome:
     palindrome initializer method
     def __init__(self, candidate):
         # input values
