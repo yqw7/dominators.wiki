@@ -26,11 +26,13 @@ https://replit.com/@nicm21/Python-Hello-Series#procedury.py
    - HTTP: Hypertext Transfer Protocol is a protocol which allows users to interact with websites through client and server data exchanges.
    - GET: Protocol to request data from a website
    - POST: Protocol which takes user inputs and sends the data to the server to be used. 
+EX: API uses GET protocol to extract data from the server
 ![image](https://user-images.githubusercontent.com/89167131/150304672-4951c8af-c05f-4a70-ae03-5c1095115427.png)
 - [x] **Library, Dependencies, Import**
 * Library: Collections of prewritten code / functions / procedures that can be used to optimize a task.
    - Dependencies: An essential library for the code to run (piece of code relies on another to run)
    - Import: An import is when you call upon a specific library to extract data from it to be used in your code.
+EX: Imports libraries that are essential for the code to run (requests). Dependencies 
 ![image](https://user-images.githubusercontent.com/89167131/150302654-48246089-700b-428c-a2b6-7c8b9092d003.png)
 - [x] **Web API, REST, FETCH, Async, Request, Response**
 * Web API: An API or collection of data that can be accessed through the web using the HTTP protocol
@@ -39,6 +41,7 @@ https://replit.com/@nicm21/Python-Hello-Series#procedury.py
    - Async: Asynchronous, data that can be accessed without refreshing the webpage 
    - Request: User input sent to the server as parameters for specific data
    - Response: Using the request output the requested data back to the webpage
+EX: My Web API and Asynch CRUD Database
 ![image](https://user-images.githubusercontent.com/89167131/150305013-426d5fff-5b35-4835-855e-53e727ec953c.png)
 https://www.delp.rocks/nicolas/
 ![image](https://user-images.githubusercontent.com/89167131/150305225-879730ec-df23-45c9-b7f4-ab3c491925a3.png)
@@ -46,12 +49,14 @@ https://www.delp.rocks/nicolas/
 - [x] **Blueprints**
 * Blueprints: Tool to organize app routes and name them specifically
 ![image](https://user-images.githubusercontent.com/89167131/150303596-d68f85ce-25b3-4330-aa51-bd3665aff74b.png)
+![image](https://user-images.githubusercontent.com/89167131/150311857-d0005822-a147-48ef-9b24-a62c372ac93d.png)
 - [x] **MVC**
 * MVC: Model-view-controller, is a software design pattern that separates the user-interface from the data from the application logic.
 - [x] **Code Sequence, Procedures/Functions, Procedural Abstraction**
 * Code Sequence: Basic algorithm where steps are carried out and completed in a specific order to reach a desired goal.
 * Procedures/Functions: Block of code that is called to perform a task and return and output as a result
 * Procedural Abstraction: Understanding when to use a procedure and what it does but not completely understanding how it does it.
+EX: Login function and temperature converter function
 https://www.delp.rocks/login/
 ![image](https://user-images.githubusercontent.com/89167131/150305867-89f13ded-ca3c-4574-a6ae-40165d815444.png)
 https://replit.com/@nicm21/Python-Hello-Series#procedury.py
@@ -62,6 +67,7 @@ https://replit.com/@nicm21/Python-Hello-Series#procedury.py
    - Attribute: A property of a class or object that stores data
    - Method: Procedure associated with a message and an object. Defines the behavior of an object.
    - Object: An object consists of methods and attributes that are the units of code for the process.
+EX: Palindrome class that uses parameters
 ```
 import re
 
@@ -132,6 +138,7 @@ class Palindrome:
 
 - [x] **CRUD**
 * Stands for Create, Read, Update, and Delete which refers to operations that can be performed on stored data within a database
+EX: CRUD Database
 https://www.delp.rocks/crud/
 ![image](https://user-images.githubusercontent.com/89167131/150306112-47d97239-87d3-4bcf-93dd-978beb86c055.png)
 - [x] **Sort, Search-Linear/Binary**
