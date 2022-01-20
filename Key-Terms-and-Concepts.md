@@ -215,7 +215,11 @@ Example:
 
 | CRUD | 
 | -----------  | 
-| **C**reate, **R**ead, **U**pdate, **D**elete are the base instructions for all files |  
+| **C**reate, **R**ead, **U**pdate, **D**elete are the base instructions for all files |
+
+| Example: |
+| -------- |
+| <img src="https://github.com/yqw7/dominators/blob/main/CRUD%20example.png?raw=true" width="600" height="400"/>  
 
 ### Sort, Search-Linear, Search-Binary
 
