@@ -35,6 +35,10 @@ function toggleInfo() {
 | -----------  | ----------- | 
 | A type of data compression that allows the data to be perfectly reconstructed   | A type of data compression that discards certain data from the original file that is deemed unnecessary |   
 
+| Example: |
+| -------- |
+| ![](https://github.com/yqw7/dominators/blob/main/static/lossless%20vs%20lossy.png?raw=true) |
+
 | Metadata | 
 | -----------  | 
 | Data about data. In other words, data embedded within a file to provide more info about this file |     
