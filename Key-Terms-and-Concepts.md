@@ -34,19 +34,19 @@
 
 | Blueprints | 
 | -----------  | 
-|              | 
+| Reduces merge conflicts and organizes files | 
 
 | MVC | 
 | -----------  | 
-|              |     
+| **Model** **V**iew **C**ontroller is an easy way to understand how websites handle user interactions |     
 
 | Code Sequence | Procedures/Functions | Procedural Abstraction | 
 | -----------  | ----------- | ----------- | 
-|              |             |             |
+| The order in which a program runs code | A procedure, is called to preform a task. A function is called to preform a task and returns an output | A detailed description of how we want a program to function so that it can be easily understood and modified accordingly |
 
 | OOP | Class | Attribute | Method | Object | 
 | -----------  | ----------- | ----------- | ----------- | ----------- |
-|              |             |             |             |             | 
+| **O**bject **O**riented **P**rogramming allows items to contain classes and objects | Written by a programmer in a defined structure that sets properties and methods common to all | Modifiable pieces of data that show more info about an object or class | A procedure associated with a message and an object, it is part of an object | A variable, data structure, function, or method that has a specific identity and behavior | 
 
 | CRUD | 
 | -----------  | 
