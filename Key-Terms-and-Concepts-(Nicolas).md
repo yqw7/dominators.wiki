@@ -104,20 +104,17 @@ class Palindrome:
     def analysis(self):
         return self._analysis
 
-# Tester Code
 if __name__ == "__main__":
-    '''Value for testing'''
+
     word1 = "a toyota"
     word2 = "python coding"
     '''Constructor of Class object'''
     palindrome = Palindrome(word1)
     palindrome1 = Palindrome(word2)
 
-    '''Using getters to obtain data from object'''
     print(f"The word {word1} = {palindrome.isPalindrome}")
     print(f"The word {word2} = {palindrome1.isPalindrome}")
 
-    '''Using method to get data from object'''
 '''
 - [x] **CRUD**
 * Stands for Create, Read, Update, and Delete which refers to operations that can be performed on stored data within a database
