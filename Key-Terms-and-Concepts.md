@@ -26,7 +26,7 @@
             document.getElementById("binary").innerHTML = 'Binary is the building block of computer software. Binary consists of 0 and 1, representing off and on respectively'
         } else {
             document.getElementById("binary").innerHTML = ''
-        }``` | 
+        } ``` | 
 
 | Lossless | Lossy | 
 | -----------  | ----------- | 
