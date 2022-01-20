@@ -63,6 +63,25 @@ function toggleInfo() {
 | -----------  | ----------- | ----------- | 
 | A collection of prewritten code (ex: functions) that a program can reference to make code easier to write and read | An item from a library or code that is required for another function or piece of code to run | A way to allow access to external code |  
 
+Example
+```
+# import "packages" from flask
+import requests
+from __init__ import app
+from redditapi import getRedditData
+
+from flask import Blueprint, render_template, request, url_for, redirect, jsonify, make_response, Flask
+from flask_restful import Api, Resource
+from crud.model import Users
+from __init__ import app
+#from wikipedia import requests
+from templates.nicolas.gameapi import api_bp
+from crud.app_crud import app_crud
+from aboutus import aboutus
+from crud.app_crud_api import app_crud_api
+
+```
+
 | Web API | REST | FETCH | Async | Request | Response |
 | -----------  | ----------- | ----------- | ----------- | ----------- | ---------- |
 | Web **A**pplication **P**rogram **I**nterface allows an application to talk to another application | **Re**presentational **S**tate **T**ransfer is a way computers on the internet  define standards for communication | FETCH fetches data from an external source to be used by a program | Allows the rest of the program to run while the data is fetched to reduce loading times  | Sending a request to another computer for data  | Response by sending data requested by another computer  |
