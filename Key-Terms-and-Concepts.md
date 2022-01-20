@@ -29,6 +29,7 @@ function toggleInfo() {
         } 
 ```
 
+## Lossless and Lossy
 
 | Lossless | Lossy | 
 | -----------  | ----------- | 
