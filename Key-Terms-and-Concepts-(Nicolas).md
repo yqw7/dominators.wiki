@@ -37,6 +37,10 @@ https://replit.com/@nicm21/Python-Hello-Series#procedury.py
    - Async: Asynchronous, data that can be accessed without refreshing the webpage 
    - Request: User input sent to the server as parameters for specific data
    - Response: Using the request output the requested data back to the webpage
+![image](https://user-images.githubusercontent.com/89167131/150305013-426d5fff-5b35-4835-855e-53e727ec953c.png)
+https://www.delp.rocks/nicolas/
+![image](https://user-images.githubusercontent.com/89167131/150305225-879730ec-df23-45c9-b7f4-ab3c491925a3.png)
+![image](https://user-images.githubusercontent.com/89167131/150304672-4951c8af-c05f-4a70-ae03-5c1095115427.png)
 - [x] **Blueprints**
 * Blueprints: Tool to organize app routes and name them specifically
 ![image](https://user-images.githubusercontent.com/89167131/150303596-d68f85ce-25b3-4330-aa51-bd3665aff74b.png)
@@ -46,6 +50,10 @@ https://replit.com/@nicm21/Python-Hello-Series#procedury.py
 * Code Sequence: Basic algorithm where steps are carried out and completed in a specific order to reach a desired goal.
 * Procedures/Functions: Block of code that is called to perform a task and return and output as a result
 * Procedural Abstraction: Understanding when to use a procedure and what it does but not completely understanding how it does it.
+https://www.delp.rocks/login/
+![image](https://user-images.githubusercontent.com/89167131/150305867-89f13ded-ca3c-4574-a6ae-40165d815444.png)
+https://replit.com/@nicm21/Python-Hello-Series#procedury.py
+![image](https://user-images.githubusercontent.com/89167131/150306954-cf4e69bb-69c0-4880-bea6-6a8b9eb96106.png)
 - [x] **OOP, Class, Attribute, Method, Object**
 * OOP: Object-oriented programming, programming system that relies on classes and objects which can contain data or code.
    - Class: Code template for creating objects in OOP using parameters 
@@ -122,6 +130,8 @@ class Palindrome:
 
 - [x] **CRUD**
 * Stands for Create, Read, Update, and Delete which refers to operations that can be performed on stored data within a database
+https://www.delp.rocks/crud/
+![image](https://user-images.githubusercontent.com/89167131/150306112-47d97239-87d3-4bcf-93dd-978beb86c055.png)
 - [x] **Sort, Search-Linear/Binary**
 * Sort: Rearrange data within a list or array based on given parameters
 * Search-Linear/Binary: Methods for searching and deriving data from a list. Linear is a sequential search (one by one), while binary finds the middle element until the element is matched with the desired one.
