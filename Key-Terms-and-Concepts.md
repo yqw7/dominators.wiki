@@ -65,6 +65,10 @@ function toggleInfo() {
 | -----------  | ----------- | ----------- | ----------- | ----------- |
 | Tells computers how to use data (like how JPG tells a computer that it is an image) | **T**ransmission **C**ontrol **P**rotocol establishes a connection between the host and destination, splits the data into parts, reassembles the data,  and doesn't end connection until transfer is complete | **H**ypertext **T**ransfer **P**rotocol is used to tell a web browser how to connect and communicate with a web server | GET is a way for a web browser to request information from a web server | POST is the opposite in Get in which it sends information from a web browser to a web server |
 
+| Example: |
+| -------- |
+| ![](https://github.com/yqw7/dominators/blob/main/static/Protocol%20Example.png?raw=true) |
+
 ### Library, Dependencies, Import
 
 | Library | Dependencies | Import | 
@@ -116,6 +120,47 @@ def calissa():
 | -----------  | 
 | Reduces merge conflicts and organizes files | 
 
+Example:
+```
+# import "packages" from flask
+import requests
+from flask import Blueprint, render_template
+from __init__ import app
+
+#from wikipedia import requests
+# create a Flask instance
+aboutus = Blueprint('aboutus', __name__)
+
+@app.route('/Ethan/')
+def stub2():
+    url = "https://api.kuroganehammer.com/api/characters"
+
+
+    response = requests.request("GET", url)
+    text = response.json()
+    return render_template("/ethan/Ethan.html", text=text)
+
+@app.route('/smashapi/')
+def smashapi():
+    url = "https://api.kuroganehammer.com/api/characters"
+
+
+    response = requests.request("GET", url)
+    text = response.json()
+    
+    return render_template("ethan/smashapi.html", text=text,)
+
+@app.route('/calissa/')
+def calissa():
+    url = "https://burgers1.p.rapidapi.com/burgers"
+
+    headers = {
+        'x-rapidapi-host': "burgers1.p.rapidapi.com",
+        'x-rapidapi-key': "d7c8c8031emshc7982f51947d6d4p19192fjsnc28f123f5152"
+    }
+
+```
+
 ### MVC
 
 | MVC | 
@@ -145,3 +190,7 @@ def calissa():
 | Sort | Search-Linear | Search-Binary |
 | -----------  | ----------- | ---------- |
 | The process of organizing a dataset to a desired order | Linear search will search through each item one by one. This can take a while to find desired item if the list is long | Jumps to the middle of a dataset and creates two bounds, it then searches one of the bounds by finding the middle of that bound. This continues until the desired item is found |
+
+| Example: |
+| -------- |
+| ![](https://www.geeksforgeeks.org/wp-content/uploads/Binary-Search.png) |
