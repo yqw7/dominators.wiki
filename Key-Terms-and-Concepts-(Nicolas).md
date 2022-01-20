@@ -12,9 +12,9 @@ https://replit.com/@nicm21/Python-Hello-Series#procedury.py
 - [x] Lossless/Lossy Compression
 * Lossless: Method of compression that involves no loss of data by "packing" data into a smaller file size.
 * Lossy: Method of compression in which the file size is reduced by eliminating certain data from the file.
-- [x] Metadata
+- [x] *Metadata
 * Metadata is data about data. For example, metadata for a file would be date created, file size, etc. as it is data that provides information about other data.
-- [x] Computer Network, Parallel/Distributed computing
+- [x] *Computer Network, Parallel/Distributed computing
 * Computer Network:
 * Parallel computing:
 * Distributed computing:
