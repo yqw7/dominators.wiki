@@ -18,15 +18,10 @@
 
 Example:
  ``` 
-function toggleInfo() {
-        const a = document.getElementById("checkboxA");
-        
-        <!-- Binary -->
-        if (a.checked) {
-            document.getElementById("binary").innerHTML = 'Binary is the building block of computer software. Binary consists of 0 and 1, representing off and on respectively'
-        } else {
-            document.getElementById("binary").innerHTML = ''
-        } 
+ response = requests.request("GET", url, headers=headers)
+    text = response.json()
+    return render_template("calissa.html", text=text)
+
 ```
 
 ### Lossless and Lossy
