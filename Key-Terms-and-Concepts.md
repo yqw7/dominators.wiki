@@ -1,8 +1,8 @@
 # Hassan and Calissa
 
-| Binary | Hexidecimal | Bit | Nibble | Byte | 
+| Binary | Hexadecimal | Bit | Nibble | Byte | 
 | -----------  | ----------- | ----------- | ----------- | ----------- |
-|              |             |             |             |             |
+| Binary is the building block of computers. It consists of 1s and 0s, each representing on and off respectively.             |             |             |             |             |
 
 | Data | Data Abstraction | 
 | -----------  | ----------- | 
