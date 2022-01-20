@@ -10,7 +10,7 @@ https://replit.com/@nicm21/Python-Hello-Series#procedury.py
 - [x] **Data, Data Abstraction**
 * Data: In computing, data is information that is efficient in movement or processing (text, numbers, etc.).
 * Data Abstraction: Data abstraction is a process of hiding irrelevant information in order to reduce complexity and focus on relevant information. An example of abstraction is the grouping and translation of bits into information like numbers, characters, and colors.
-EX: Joke API converts JSON data to text to be read and understood by the user
+* EX: Joke API converts JSON data to text to be read and understood by the user
 ![image](https://user-images.githubusercontent.com/89167131/150308486-f967237b-5d0f-4088-80c6-f16281b28110.png)
 - [x] **Lossless/Lossy Compression**
 * Lossless: Method of compression that involves no loss of data by "packing" data into a smaller file size.
