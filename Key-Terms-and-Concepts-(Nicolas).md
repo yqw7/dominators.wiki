@@ -28,7 +28,8 @@ https://replit.com/@nicm21/Python-Hello-Series#procedury.py
 * Library: Collections of prewritten code / functions / procedures that can be used to optimize a task.
    - Dependencies: An essential library for the code to run (piece of code relies on another to run)
    - Import: An import is when you call upon a specific library to extract data from it to be used in your code.
-'''import requests
+'''
+import requests
 from __init__ import app
 from redditapi import getRedditData
 from flask import Blueprint, render_template, request, url_for, redirect, jsonify, make_response, Flask
