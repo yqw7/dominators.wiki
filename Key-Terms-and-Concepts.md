@@ -30,7 +30,7 @@
 
 | Web API | REST | FETCH | Async | Request | Response |
 | -----------  | ----------- | ----------- | ----------- | ----------- | ---------- |
-| Web **A**pplication **P**rogram **I**nterface allows an application to talk to another application | **Re**presentational **S**tate **T**ransfer is a way computers on the internet  define standards for communication |             |             |             |            |
+| Web **A**pplication **P**rogram **I**nterface allows an application to talk to another application | **Re**presentational **S**tate **T**ransfer is a way computers on the internet  define standards for communication | FETCH fetches data from an external source to be used by a program | Allows the rest of the program to run while the data is fetched to reduce loading times  | Sending a request to another computer for data  | Response by sending data requested by another computer  |
 
 | Blueprints | 
 | -----------  | 
@@ -50,7 +50,7 @@
 
 | CRUD | 
 | -----------  | 
-|              |  
+| **C**reate, **R**ead, **U**pdate, **D**elete are the base instructions for all files |  
 
 | Sort | Search-Linear/Binary |
 | -----------  | ----------- |
