@@ -24,6 +24,7 @@ https://replit.com/@nicm21/Python-Hello-Series#procedury.py
    - HTTP: Hypertext Transfer Protocol is a protocol which allows users to interact with websites through client and server data exchanges.
    - GET: Protocol to request data from a website
    - POST: Protocol which takes user inputs and sends the data to the server to be used. 
+![image](https://user-images.githubusercontent.com/89167131/150304672-4951c8af-c05f-4a70-ae03-5c1095115427.png)
 - [x] **Library, Dependencies, Import**
 * Library: Collections of prewritten code / functions / procedures that can be used to optimize a task.
    - Dependencies: An essential library for the code to run (piece of code relies on another to run)
