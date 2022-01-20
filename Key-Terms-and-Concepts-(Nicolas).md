@@ -50,7 +50,8 @@ https://replit.com/@nicm21/Python-Hello-Series#procedury.py
    - Attribute: A property of a class or object that stores data
    - Method: Procedure associated with a message and an object. Defines the behavior of an object.
    - Object: An object consists of methods and attributes that are the units of code for the process.
-````import re
+```
+import re
 
 class Palindrome:
     palindrome initializer method
