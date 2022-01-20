@@ -26,7 +26,7 @@
 
 | Library | Dependencies | Import | 
 | -----------  | ----------- | ----------- | 
-|              |             |             |  
+| A collection of prewritten code (ex: functions) that a program can reference to make code easier to write and read | An item from a library or code that is required for another function or piece of code to run | A way to allow access to external code |  
 
 | Web API | REST | FETCH | Async | Request | Response |
 | -----------  | ----------- | ----------- | ----------- | ----------- | ---------- |
