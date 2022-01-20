@@ -104,7 +104,7 @@ class Palindrome:
     def analysis(self):
         return self._analysis
 
-if __name__ == "__main__":
+    if __name__ == "__main__":
 
     word1 = "a toyota"
     word2 = "python coding"
