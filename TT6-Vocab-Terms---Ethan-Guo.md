@@ -3,6 +3,7 @@
 * Bit - the most basic unit of of information in computing; has two values, 0 and 1 
 * Nibble - 4 bits or half a byte 
 * Byte - 8 bits 
+![](https://www.google.com/url?sa=i&url=http%3A%2F%2Fwww.csit.parkland.edu%2F~smauney%2Fcsc130%2Fbase_16.shtml&psig=AOvVaw1rw-te-uk1dz5YTtg_T-jO&ust=1642877924952000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCNDYjbnDw_UCFQAAAAAdAAAAABAD)
 * Data - the quantities, characters, or symbols on which a computer can perform operations; this "stuff" can be stored and transmitted 
 * Data Abstraction - the process of decreasing the complexity to focus on the main idea 
 * Lossless Compression - the process of compressing data and then completely reconstructing it again; it is completely reversible and best for text, spreadsheets, etc.; the quality of the data stays the same while the size changes
