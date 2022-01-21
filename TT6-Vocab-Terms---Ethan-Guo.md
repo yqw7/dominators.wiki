@@ -12,13 +12,14 @@
 * Parallel Computing - using two or more processors to run different parts of task 
 * Distributed Computing - using two or more computers to run different parts of a task 
 * Protocol - an agreed upon set of rules that specify the behavior of a system 
-* TCP - Transmission Control Protocol 
-* IP - Internet Protocol 
-* HTTP - Hypertext Transfer Protocol; a protocol created that can edit, import and utilize files for web pages; enables communication between clients and servers 
-* GET - used to request data from a specified source
-* POST - used to send data to a server to create or update a resource 
+* TCP/IP - name given to entire IP suite of protocols 
+    * TCP - Transmission Control Protocol; defines how to disassemble data into small packets and rearranges them on the other end
+    * IP - Internet Protocol ; defines how to address and route each data packet and make sure it gets to where it needs to be 
+* HTTP - Hypertext Transfer Protocol; a protocol created that can edit, import and utilize files for web pages; enables communication between clients and servers; designed for the transmission of hypermedia docs 
+* GET - a way of requesting and retrieving data from a server 
+* POST - a way of requesting data so the target process the requested data 
 * Library - a file that contains procedures that can be used in a program 
-* Dependencies - a link or relationship between activities and project elements 
+* Dependencies - a function that is required for other specific parts of the code to work 
 * Import - a function used in python to search and import modules; then functions in these modules can be utilized in that python file 
 * Web API - Web Application Programming Interface; an api for use on the web 
 * REST - Representational State Transfer; a software architectural style that was created to guide the design and development of the World Wide Web. 
@@ -29,8 +30,8 @@
 * MVC - Model, View, Control ; a software design planner used for developing user interfaces 
 * Code Sequence - a software analysis method that is used to identify structural units in code under a test 
 * Procedures/Functions - a specific block of code that is specifically meant to do something; is called upon later in other code 
-* Procedural Abstraction - process of making code easier to understand and read by adding procedures 
-* OOP - Object - Oriented Programming; programming form based on "objects" which can contain data and code 
+* Procedural Abstraction - process of making code easier to understand and read by adding procedures; A detailed description of how we want a program to function; requires parameters and it is expected that the code works based on these parameters 
+* OOP - Object - Oriented Programming; programming form based on "objects" and data vs logic and functions 
 * Class - a defined structure to create an object; defines a set of properties and methods that are common to all objects of one type
 * Attribute - a changeable property or characteristic of a program that can be set to different values 
 * Method - procedure associated with a message or object 
