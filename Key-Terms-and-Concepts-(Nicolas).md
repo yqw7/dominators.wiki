@@ -30,7 +30,7 @@
 * Protocol: Used in object-oriented programming that sets rules that allow devices to communicate with one another.
    - TCP/IP: Transmission Control Protocol/Internet Protocol, a set of communication protocols used to connect network devices on the internet. IP addresses act as the route for the exchange of data.
    - HTTP: Hypertext Transfer Protocol is a protocol which allows users to interact with websites through client and server data exchanges.
-   - GET: Protocol to request data from a website
+   - GET: Protocol for a website to request data from a web server
    - POST: Protocol which takes user inputs and sends the data to the server to be used. 
 * EX: API uses GET protocol to extract data from the server
 ![image](https://user-images.githubusercontent.com/89167131/150304672-4951c8af-c05f-4a70-ae03-5c1095115427.png)
