@@ -153,4 +153,4 @@ https://www.delp.rocks/crud/
 * Sort: Rearrange data within a list or array based on given parameters
 * Search-Linear/Binary: Methods for searching and deriving data from a list. Linear is a sequential search (one by one), while binary finds the middle element until the element is matched with the desired one.
 EX: Linear vs. Binary Search
-![image](https://user-images.githubusercontent.com/89167131/150492428-72bff543-1db1-4aa4-9fa6-195a17b9b24a.png)
+![image](https://user-images.githubusercontent.com/89167131/150492699-5bfe2ad8-81e1-4db2-9c64-a4b24f66ae8c.png)
