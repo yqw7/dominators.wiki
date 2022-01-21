@@ -14,12 +14,18 @@
 - [x] **Lossless/Lossy Compression**
 * Lossless: Method of compression that involves no loss of data by "packing" data into a smaller file size.
 * Lossy: Method of compression in which the file size is reduced by eliminating certain data from the file.
+* EX: Lossy vs. Lossless 
+![image](https://user-images.githubusercontent.com/89167131/150490505-fe1dcd27-bcb3-43f1-8bf8-421fdb6bc38f.png)
 - [x] **Metadata**
 * Metadata is data about data. For example, metadata for a file would be date created, file size, etc. as it is data that provides information about other data.
+* EX: Metadata of a PDF:
+![image](https://user-images.githubusercontent.com/89167131/150490952-f0182e3b-f825-4597-a6ef-f511738502d7.png)
 - [x] **Computer Network, Parallel/Distributed computing**
 * Computer Network: Interconnected computing devices that communicate to exchange data between each other.
    - Parallel computing: Computing on a single device of multiple tasks at the same time to increase efficiency
    - Distributed computing: Computing on multiple devices to complete a single task efficiently
+* EX: Parallel vs Distributed Computing
+![image](https://user-images.githubusercontent.com/89167131/150491519-a6d3e1c9-bef7-489c-9dc7-31aafcb37c6f.png)
 - [x] **Protocol, TCP/IP, HTTP, GET, POST**
 * Protocol: Used in object-oriented programming that sets rules that allow devices to communicate with one another.
    - TCP/IP: Transmission Control Protocol/Internet Protocol, a set of communication protocols used to connect network devices on the internet. IP addresses act as the route for the exchange of data.
