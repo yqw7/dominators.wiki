@@ -4,7 +4,7 @@
    - Bit: (binary digiit) The smallest unit of data in a computer containing a binary value
    - Nibble: 4-bit or half-byte binary unit used in computer technology 
    - Byte: 8-bit or 2-nibble binary unit used in computer technology 
-* Hexadecimal: Hexadecimal is a base 16 decimal system used to represent 4 bits of binary data in a more readable form for humans
+* Hexadecimal: Hexadecimal is a base 16 decimal system used to represent 4 bits of binary data in a more readable form for humans. (letters + numbers)
 ![image](https://user-images.githubusercontent.com/89167131/150307461-c91f0328-7773-44a3-b06b-55de4bf47df3.png)
 - [x] **Data, Data Abstraction**
 * Data: In computing, data is information that is efficient in movement or processing (text, numbers, etc.).
