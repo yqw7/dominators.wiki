@@ -58,6 +58,8 @@ https://www.delp.rocks/nicolas/
 ![image](https://user-images.githubusercontent.com/89167131/150311857-d0005822-a147-48ef-9b24-a62c372ac93d.png)
 - [x] **MVC**
 * MVC: Model-view-controller, is a software design pattern that separates the user-interface from the data from the application logic.
+* EX: MVC
+![image](https://user-images.githubusercontent.com/89167131/150492099-53a4779e-e435-4198-bb83-c714edd8ea85.png)
 - [x] **Code Sequence, Procedures/Functions, Procedural Abstraction**
 * Code Sequence: Basic algorithm where steps are carried out and completed in a specific order to reach a desired goal.
 * Procedures/Functions: Block of code that is called to perform a task and return and output as a result
@@ -150,3 +152,5 @@ https://www.delp.rocks/crud/
 - [x] **Sort, Search-Linear/Binary**
 * Sort: Rearrange data within a list or array based on given parameters
 * Search-Linear/Binary: Methods for searching and deriving data from a list. Linear is a sequential search (one by one), while binary finds the middle element until the element is matched with the desired one.
+EX: Linear vs. Binary Search
+![image](https://user-images.githubusercontent.com/89167131/150492428-72bff543-1db1-4aa4-9fa6-195a17b9b24a.png)
