@@ -4,13 +4,17 @@ Our idea is to add onto the search bar, making the option to filter through the 
 # Requirements
 User Input
 - The search bar and filter options (which will be clickable boxes) are user input via typing/clicking
+
 Use of list/collection type
 - Use of dictionary in order to be able to filter through elements
+
 Procedures purpose
 - Name: filterSelection
 - Return type: Text
 - Parameters: selected filter options
+
 Algorithm 
 - Includes selection via eliminating items not included in the filter
+
 Output
 - Filtered classes based on user input
