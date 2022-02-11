@@ -22,5 +22,8 @@
 messed around with filtering lists that would be used in my code
 ![image](https://user-images.githubusercontent.com/89167131/153670329-3c6b69ca-9dbe-429f-ba62-9d1d50cb3969.png)
 2. Github Commits on Create Task file and front end
+https://github.com/yqw7/dominators/commits/main
+![image](https://user-images.githubusercontent.com/89167131/153671008-fceca33b-1da5-45e1-a6f8-5960eecacd43.png)
+
 
 
