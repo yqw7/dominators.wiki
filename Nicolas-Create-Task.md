@@ -18,8 +18,9 @@
 * Relates to PBL as it gives recommendations for classes in Del Norte
 
 * Work Evidence for Week 9:
--https://replit.com/@nicm21/Python-Hello-Series#procedury.py
+1. https://replit.com/@nicm21/Python-Hello-Series#procedury.py
 messed around with filtering lists that would be used in my code
 ![image](https://user-images.githubusercontent.com/89167131/153670329-3c6b69ca-9dbe-429f-ba62-9d1d50cb3969.png)
+2. Github Commits on Create Task file and front end
 
 
