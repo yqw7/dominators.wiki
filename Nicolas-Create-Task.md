@@ -1,16 +1,16 @@
 **Create Task Idea**
--Filtered Search based on previous class experience, Recommendations for AP classes
+-Recommendations for AP classes based on questions
 
 * Did you just receive your CRF for next year? Are you unsure which classes you should take? Can you handle the workload? What APs are easiest? Well, I can help!
 
-* Instructions for input:
+* Instructions for input: The Code will use user inputs to search through a list and filter out possibilities
 
-* Use of at least one list (or other collection type):
+* Use of at least one list (or other collection type): List to store list of AP classes and data for each class (ie. difficulty, prerequisites, etc.)
 
-* Procedure:
+* Procedure: In order to make my task, I will use a procedure that checks answers to the questions (user generated inputs) and use if functions and other to find what classes work well for the selected inputs
 
-* Algorithm:
+* Algorithm: The algorithm in my program is found in the procedure of my code which uses user generated inputs to select AP classes that work best for the student. It uses Sequencing by running in a specific order, it takes the input and compares it to the classes in the list and then filters out bad options to print or output a filtered list of good AP class suggestions. It uses selection by changing its output based on the decisions and inputs of the user. It uses iteration as it repeats for the number of AP classes needed.
 
-* Calls to your student-developed procedure:
+* Calls to your student-developed procedure: After the student selects a submit button to register his response, the procedure to filter the list will be called.
 
-* Instructions for output (tactile, audible, visual, or textual):
+* Instructions for output (tactile, audible, visual, or textual): Based on the program and its use, the output will be textual, displaying the AP Classes that best fit the student.
