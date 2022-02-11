@@ -32,13 +32,13 @@ There will be a guide created to assist non deployment managers in updating the 
 
 once in terminal, do the following:
 
-cd ~/dominators
+* cd ~/dominators
 
-source delp/bin/activate
+* source delp/bin/activate
 
-pip install -r requirements.txt
+* pip install -r requirements.txt
 
-cd
+* cd
 
 # Nginx config file
 ```
