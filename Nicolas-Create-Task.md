@@ -14,3 +14,5 @@
 * Calls to your student-developed procedure: After the student selects a submit button to register his response, the procedure to filter the list will be called.
 
 * Instructions for output (tactile, audible, visual, or textual): Based on the program and its use, the output will be textual, displaying the AP Classes that best fit the student.
+
+* Relates to PBL as it gives recommendations for classes in Del Norte
