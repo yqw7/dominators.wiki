@@ -3,7 +3,7 @@ Our idea is to add onto the search bar, making the option to filter through the 
 
 # Example
 
-
+![](https://github.com/yqw7/dominators/blob/main/static/FiltersExample.png)
 
 # Requirements
 **User Input**
