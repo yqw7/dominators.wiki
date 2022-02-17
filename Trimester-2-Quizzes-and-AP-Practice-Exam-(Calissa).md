@@ -12,3 +12,8 @@
 | Practice Tests |
 | ------ |  
 | ![](https://github.com/yqw7/dominators/blob/main/static/Tri%202%20Work/Screen%20Shot%202022-02-17%20at%2012.15.05%20PM.png?raw=true) | 
+
+## 1/14 Test Corrections
+| Q19 | Q49 |
+| ----------| ----------|
+| ![](https://github.com/yqw7/dominators/blob/main/static/Tri%202%20Work/Screen%20Shot%202022-02-17%20at%2012.48.45%20PM.png?raw=true) | ![](https://github.com/yqw7/dominators/blob/main/static/Tri%202%20Work/Screen%20Shot%202022-02-17%20at%2012.48.37%20PM.png?raw=true) |
