@@ -1,4 +1,4 @@
-**5.1 - 5.6 Video Notes **
+**5.1 - 5.6 Video Notes**
 * People create computing innovations
 * The way people complete tasks often changes to incorporate new computing innovations
 * Not every effect of a computing innovation is anticipated in advance
