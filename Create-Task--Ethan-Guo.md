@@ -10,12 +10,12 @@ Idea: The program accepts a list of numbers and then you can tell it what you wa
 ### Result 
 [https://replit.com/@EthanGuo6/Sandox#main.py](https://replit.com/@EthanGuo6/Sandox#main.py)
 This is the result of the Create Task Project. **This is not complete**
-Input: User inputs any size list first. 
-Use of list/collection type: The functions all use the user inputted list. The menu itself is actually using an array. The menu uses 2D array that contains both the functions that is displayed and the file used 
-Procedure: Every single time the user inputs a number, it corresponds to a specific file which is then executed. In each file is a function that does what the number says it does 
-Algorithm: Uses a lot of sequencing specifically when creating the menu. The code is run sequentially and whenever input is given, it reruns everything again. 
-Calls: The functions run in each file are called to actually work. 
-Output: The output is just completely text and numbers 
+* Input: User inputs any size list first. 
+* Use of list/collection type: The functions all use the user inputted list. The menu itself is actually using an array. The menu uses 2D array that contains both the functions that is displayed and the file used 
+* Procedure: Every single time the user inputs a number, it corresponds to a specific file which is then executed. In each file is a function that does what the number says it does 
+* Algorithm: Uses a lot of sequencing specifically when creating the menu. The code is run sequentially and whenever input is given, it reruns everything again. 
+* Calls: The functions run in each file are called to actually work. 
+* Output: The output is just completely text and numbers 
  
 ## Create Task Project for AP Exam 
 I have an alternate idea for the AP Exam that I feel is a better show of my abilities. It is a reflex tester. There will be 5 buttons. 3 will randomly change colors when you start and a timer will start. Once all three buttons are clicked, the timer is ended and it displays your time. 
