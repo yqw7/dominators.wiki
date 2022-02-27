@@ -9,6 +9,7 @@ Idea: The program accepts a list of numbers and then you can tell it what you wa
 
 ### Result 
 [https://replit.com/@EthanGuo6/Sandox#main.py](https://replit.com/@EthanGuo6/Sandox#main.py)
+[1 Minute Video ](https://www.loom.com/share/883d203f96ab475d82ff387ac09d1452)
 This is the result of the Create Task Project. **This is not complete**
 * Input: User inputs any size list first. 
 * Use of list/collection type: The functions all use the user inputted list. The menu itself is actually using an array. The menu uses 2D array that contains both the functions that is displayed and the file used 
