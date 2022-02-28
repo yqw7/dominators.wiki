@@ -23,6 +23,9 @@ Our idea is to add onto the search bar, making the option to filter through the 
 **Output**
 - Filtered classes based on user input
 
+# Video
+[https://youtu.be/9fYa0TLMBws](https://youtu.be/9fYa0TLMBws)
+
 # Written Responses
 ### 3a
 |  i  | ii  | iii |
