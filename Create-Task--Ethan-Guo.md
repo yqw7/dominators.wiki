@@ -1,5 +1,4 @@
 
-***
 # Create Task Project for Website 
 Idea: The program accepts a list of numbers and then you can tell it what you want to do with the list out of the given options. The way the program works is that it will ask the user for a list of numbers. Then it will display a menu with different functions such as the average of all numbers, the sum of all numbers, the biggest number, the smallest number and etc.  
 * Input: The user has to input a list which the program can use later
