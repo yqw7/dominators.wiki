@@ -24,7 +24,7 @@
 * https://drive.google.com/file/d/1NTIRJjqOZPnd1AgSkR2PnDV8pUQWaNBa/view
 
 
-* Work Evidence for Week 9:
+**Work Evidence for Week 9:**
 1. https://replit.com/@nicm21/Python-Hello-Series#procedury.py
 messed around with filtering lists that would be used in my code
 ![image](https://user-images.githubusercontent.com/89167131/153670329-3c6b69ca-9dbe-429f-ba62-9d1d50cb3969.png)
