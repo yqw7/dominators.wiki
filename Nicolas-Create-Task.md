@@ -17,6 +17,13 @@
 
 * Relates to PBL as it gives recommendations for classes in Del Norte
 
+**Finished Code**
+* https://github.com/yqw7/dominators/blob/main/templates/nicolas/create.py
+
+**Video**
+* https://drive.google.com/file/d/1NTIRJjqOZPnd1AgSkR2PnDV8pUQWaNBa/view
+
+
 * Work Evidence for Week 9:
 1. https://replit.com/@nicm21/Python-Hello-Series#procedury.py
 messed around with filtering lists that would be used in my code
