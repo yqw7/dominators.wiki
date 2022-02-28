@@ -84,7 +84,7 @@ ii)
 | --- | --- |
 | The procedure determines wether the element contains any of the tags selected | The procedure determines wether the element does not have any of the tags selected | 
 
-i)
+iii)
 | Result of first call | Result of second call |
 | --- | --- |
 | The classes containing the selected tag with gain the "show" class, and then will be displayed to the user | The classes not containing the selected tag will lose the "show" class, and then will be hidden from the user | 
