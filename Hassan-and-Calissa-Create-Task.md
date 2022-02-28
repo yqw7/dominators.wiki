@@ -35,18 +35,14 @@ Our idea is to add onto the search bar, making the option to filter through the 
 i) The first program code segment must show how data have been
 stored in the list. 
 
-'''
 code
-'''
 
 ii) The second program code segment must show the data in the
 same list being used, such as creating new data from the existing
 data or accessing multiple elements in the list, as part of fulfilling
 the program’s purpose. 
 
-'''
 code
-'''
 
 Then, provide a written response that does all three of the following: 
 |  iii  | iv | 
@@ -66,62 +62,14 @@ on the functionality of the procedure
 - Implements an algorithm that includes sequencing, selection,
 and iteration 
 
-
-'''
-
-filterSelection("all")
-    function filterSelection(c) {
-        var x, i;
-        x = document.getElementsByClassName("filterDiv");
-        if (c == "all") c = "";
-        // Add the "show" class (display:block) to the filtered elements, and remove the "show" class from those not selected
-        for (i = 0; i < x.length; i++) {
-            removeClass(x[i], "show");
-            if (x[i].className.indexOf(c) > -1) addClass(x[i], "show");
-        }
-    }
-
-    // Show filtered elements
-    function addClass(element, name) {
-        var i, arr1, arr2;
-        arr1 = element.className.split(" ");
-        arr2 = name.split(" ");
-        for (i = 0; i < arr2.length; i++) {
-            if (arr1.indexOf(arr2[i]) == -1) {
-                element.className += " " + arr2[i];
-            }
-        }
-    }
-
-    // Hide elements that are not selected
-    function removeClass(element, name) {
-        var i, arr1, arr2;
-        arr1 = element.className.split(" ");
-        arr2 = name.split(" ");
-        for (i = 0; i < arr2.length; i++) {
-            while (arr1.indexOf(arr2[i]) > -1) {
-                arr1.splice(arr1.indexOf(arr2[i]), 1);
-            }
-        }
-        element.className = arr1.join(" ");
-    }
-
-'''
+code
 
 ii) 
 
-'''
- <button class="btn active" onclick="filterSelection('all')"> Show all</button>
-        <button class="btn" onclick="filterSelection('AP')"> AP</button>
-        <button class="btn" onclick="filterSelection('Honors')"> Honors</button>
-        <button class="btn" onclick="filterSelection('STEM')"> STEM </button>
-        <button class="btn" onclick="filterSelection('fineArt')"> Fine Arts </button>
-
-'''
-
+code
 
 
 |  iii  | iv | 
 | --- | --- | 
 | Describes in general what the identified procedure does and how it contributes to the overall functionality of the program | Explains in detailed steps how the algorithm implemented in the identified procedure works. Your explanation must be detailed enough for someone else to recreate it. | 
-| The procedure determines wether or not a certain tag has been selected (via user input by clicking one of the buttons). If it is selected, the function adds the "show" class to the element (the box/class). It does this through the addClass function, which contains 2 arrays, 1 for className which sets the value of a class attribute to an element, and one for name. If a tag is not selected, it will remove the "show" class using the removeClass function, which takes off the "show" tag so the element is hidden. | The first function, filterSelection, determines wether or not to add the "show" class to the element. It does this by first searching for each filterDiv (classes) using a for condition, then it determines wether it contains the tag selected using an if condition to add or removes the "show" class. If the element does not have the tag selected, it will use the function removeClass, which contains 2 arrays, 1 for className which sets the value of a class attribute to an element, and one for name. It removes the "show" class from arr1. If the element does contain the tag, it will use the addClass function which has the same arrays as removeClass, but instead adds the "show" class to arr1.   |
+| The procedure determines wether or not a certain tag has been selected (via user input by clicking one of the buttons). If it is selected, the function adds the "show" class to the element (the box/class). It does this through the addClass function, which contains 2 arrays, 1 for className which sets the value of a class attribute to an element, and one for name. If a tag is not selected, it will remove the "show" class using the removeClass function, which takes off the "show" tag so the element is hidden. | The first function, filterSelection, determines wether or not to add the "show" class to the element. It does this by first searching for each filterDiv (classes) using a for condition, then it determines wether it contains the tag selected using an if condition to add or removes the "show" class. If the element does not have the tag selected, it will use the function removeClass, which contains 2 arrays, 1 for className which sets the value of a class attribute to an element, and one for name. It removes the "show" class from arr1. If the element does contain the tag, it will use the addClass function which has the same arrays as removeClass, but instead adds the "show" class to arr1.|
