@@ -21,7 +21,7 @@
 * https://github.com/yqw7/dominators/blob/main/templates/nicolas/create.py
 
 **Video**
-* https://drive.google.com/file/d/1NTIRJjqOZPnd1AgSkR2PnDV8pUQWaNBa/view
+* https://drive.google.com/file/d/1u14zIEh_jV6X8AfYjGW5TGbu8AzW4rF3/view
 
 **Written Response**
 * The overall purpose of the program is to help students narrow down the number of possible AP Classes by giving suggestions based on their input and personality of what AP Classes they should take. With CRF just coming out, it is a helpful tool for students who don't know what classes to take.
