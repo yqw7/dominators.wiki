@@ -23,14 +23,22 @@
 **Video**
 * https://drive.google.com/file/d/1NTIRJjqOZPnd1AgSkR2PnDV8pUQWaNBa/view
 
-
-**Work Evidence for Week 9:**
-1. https://replit.com/@nicm21/Python-Hello-Series#procedury.py
-messed around with filtering lists that would be used in my code
-![image](https://user-images.githubusercontent.com/89167131/153670329-3c6b69ca-9dbe-429f-ba62-9d1d50cb3969.png)
-2. Github Commits on Create Task file and front end
-https://github.com/yqw7/dominators/commits/main
-![image](https://user-images.githubusercontent.com/89167131/153671008-fceca33b-1da5-45e1-a6f8-5960eecacd43.png)
+**Written Response**
+* The overall purpose of the program is to help students narrow down the number of possible AP Classes by giving suggestions based on their input and personality of what AP Classes they should take. With CRF just coming out, it is a helpful tool for students who don't know what classes to take.
+* The functionality of the code as demonstrated in the video is imputing information of a student to determine what AP Classes they could take. It takes a few classes from a list of all AP Classes and outputs it to the user.
+* The input is the user's response to questions like how many ap's they want to take, what subjects they're interested in, and how hard of an ap they can handle. The output is a few ap classes that they should take and are printed to the user. 
+* ![image](https://user-images.githubusercontent.com/89167131/156054905-6064784d-6481-42b0-8ac5-5e4a34cc29f0.png)
+* ![image](https://user-images.githubusercontent.com/89167131/156054969-e85575c3-ec0c-42ab-9900-4397bf4caffe.png)
+* The name of the list being used in the response is "classes"
+* The data contained in the list is all the AP classes offered at Del Norte 
+* The list helps sort AP Classes so it can be accessed and taken from based on inputs from the user. It makes it easier than writing out each line with each AP class. Also, the list of Classes is sorted by difficulty so it can output the right AP Classes based on the user's input
+* ![image](https://user-images.githubusercontent.com/89167131/156055661-fcc02ba8-4e78-4150-8ccf-f04620f466da.png)
+* ![image](https://user-images.githubusercontent.com/89167131/156055731-524d44ac-95e6-4dfd-93f0-df3ac7da7e36.png)
+* The procedure makes the code function by taking the user input and determining which outputs or which elements from the list are needed to be outputted. 
+* In my algorithm from the procedure, it uses conditionals to output specific elements from a list based on answers or inputs from a user.
+* First Call and Second Call: ![image](https://user-images.githubusercontent.com/89167131/156057688-f637f208-7510-4e8d-96af-da05ec3acc6a.png)
+* The condition tested of the first call is if the subject they are interested in is science and they can handle a hard AP class, the condition tested of the other call is if the subject they are interested in is social studies and they can handle an easy AP class
+* As seen in the above screen shot the output of the first call is difficult science AP classes (Physics 2, Physics C - Mechanics, Physics C - E/M, Chemistry) and the output of the second call is easy social studies AP classes (Human Geography, US Comparative Government, US Gov & Politics)
 
 
 
