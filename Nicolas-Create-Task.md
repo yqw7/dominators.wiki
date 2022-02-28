@@ -27,7 +27,7 @@
 * The overall purpose of the program is to help students narrow down the number of possible AP Classes by giving suggestions based on their input and personality of what AP Classes they should take. With CRF just coming out, it is a helpful tool for students who don't know what classes to take.
 * The functionality of the code as demonstrated in the video is imputing information of a student to determine what AP Classes they could take. It takes a few classes from a list of all AP Classes and outputs it to the user.
 * The input is the user's response to questions like how many ap's they want to take, what subjects they're interested in, and how hard of an ap they can handle. The output is a few ap classes that they should take and are printed to the user. 
-* ![image](https://user-images.githubusercontent.com/89167131/156054905-6064784d-6481-42b0-8ac5-5e4a34cc29f0.png)
+* ![image](https://user-images.githubusercontent.com/89167131/156058267-d356583a-8307-4db5-8553-40f96803db65.png)
 * ![image](https://user-images.githubusercontent.com/89167131/156054969-e85575c3-ec0c-42ab-9900-4397bf4caffe.png)
 * The name of the list being used in the response is "classes"
 * The data contained in the list is all the AP classes offered at Del Norte 
