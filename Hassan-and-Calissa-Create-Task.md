@@ -35,14 +35,14 @@ Our idea is to add onto the search bar, making the option to filter through the 
 i) The first program code segment must show how data have been
 stored in the list. 
 
-code
+![](https://github.com/yqw7/dominators/blob/main/static/createTask(Calissa)/Screen%20Shot%202022-02-27%20at%209.00.18%20PM.png?raw=true)
 
 ii) The second program code segment must show the data in the
 same list being used, such as creating new data from the existing
 data or accessing multiple elements in the list, as part of fulfilling
 the program’s purpose. 
 
-code
+![](https://github.com/yqw7/dominators/blob/main/static/createTask(Calissa)/Screen%20Shot%202022-02-27%20at%209.03.52%20PM.png?raw=true)
 
 Then, provide a written response that does all three of the following: 
 |  iii  | iv | v |
@@ -59,11 +59,12 @@ on the functionality of the procedure
 - Implements an algorithm that includes sequencing, selection,
 and iteration 
 
-code
+![](https://github.com/yqw7/dominators/blob/main/static/createTask(Calissa)/Screen%20Shot%202022-02-27%20at%209.01.00%20PM.png?raw=true)
 
-ii) 
+ii) The second program code segment must show where your
+student-developed procedure is being called in your program.
 
-code
+![](https://github.com/yqw7/dominators/blob/main/static/createTask(Calissa)/Screen%20Shot%202022-02-27%20at%209.01.58%20PM.png?raw=true)
 
 
 |  iii  | iv | 
