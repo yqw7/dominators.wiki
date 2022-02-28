@@ -108,6 +108,7 @@ filterSelection("all")
 ii) 
 
 '''
+
  <button class="btn active" onclick="filterSelection('all')"> Show all</button>
         <button class="btn" onclick="filterSelection('AP')"> AP</button>
         <button class="btn" onclick="filterSelection('Honors')"> Honors</button>
