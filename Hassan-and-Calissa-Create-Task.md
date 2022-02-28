@@ -45,13 +45,10 @@ the program’s purpose.
 code
 
 Then, provide a written response that does all three of the following: 
-|  iii  | iv | 
-| --- | --- | 
-| Identifies the name of the list being used in this response| Describes what the data contained in the list represent in your
-program | Explains how the selected list manages complexity in your program
-code by explaining why your program code could not be written, or
-how it would be written differently, if you did not use the list |
-| | | |
+|  iii  | iv | v |
+| --- | --- | --- |
+| Identifies the name of the list being used in this response| Describes what the data contained in the list represent in your program | Explains how the selected list manages complexity in your program code by explaining why your program code could not be written, or how it would be written differently, if you did not use the list |
+| The name of the array is classList, making it easy to recognize| The data represented represents the each of the classes, AP CSP, HPOE, and APSA. | Without an array, it would be much harder to try and filter through each of the classes and add the "show" class to it. In addition, it makes it easy for the programmer to see what classes the procedures are searching through and add or delete things from the array. | 
 
 ### 3c
 i) The first program code segment must be a student-developed
