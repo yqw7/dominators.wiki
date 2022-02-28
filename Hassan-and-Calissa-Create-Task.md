@@ -106,17 +106,17 @@ filterSelection("all")
 '''
 
 ii) 
+
 '''
  <button class="btn active" onclick="filterSelection('all')"> Show all</button>
         <button class="btn" onclick="filterSelection('AP')"> AP</button>
         <button class="btn" onclick="filterSelection('Honors')"> Honors</button>
         <button class="btn" onclick="filterSelection('STEM')"> STEM </button>
         <button class="btn" onclick="filterSelection('fineArt')"> Fine Arts </button>
+
 '''
+
 |  iii  | iv | 
 | --- | --- | 
-| Describes in general what the identified procedure does and how it
-contributes to the overall functionality of the program | Explains in detailed steps how the algorithm implemented in the
-identified procedure works. Your explanation must be detailed
-enough for someone else to recreate it. | 
+| Describes in general what the identified procedure does and how it contributes to the overall functionality of the program | Explains in detailed steps how the algorithm implemented in the identified procedure works. Your explanation must be detailed enough for someone else to recreate it. | 
 | The procedure determines wether or not a certain tag has been selected (via user input by clicking one of the buttons). If it is selected, the function adds the "show" class to the element (the box/class). It does this through the addClass function, which contains 2 arrays, 1 for className which sets the value of a class attribute to an element, and one for name. If a tag is not selected, it will remove the "show" class using the removeClass function, which takes off the "show" tag so the element is hidden. | The first function, filterSelection, determines wether or not to add the "show" class to the element. It does this by first searching for each filterDiv (classes) using a for condition, then it determines wether it contains the tag selected using an if condition to add or removes the "show" class. If the element does not have the tag selected, it will use the function removeClass, which contains 2 arrays, 1 for className which sets the value of a class attribute to an element, and one for name. It removes the "show" class from arr1. If the element does contain the tag, it will use the addClass function which has the same arrays as removeClass, but instead adds the "show" class to arr1.   |
