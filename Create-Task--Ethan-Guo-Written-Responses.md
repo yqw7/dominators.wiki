@@ -29,11 +29,59 @@ The identified procedure just finds the sum of the data given. The function is d
 
 **D**   
 1.   
- def sum(data):    
-  return sum(data)    
+def list_menu():
+  print()
+  title = "List Functions" + banner
+  buildmenu(title, list_func)
+  
 2.   
-def average(data):    
-  return sum(data)/len(data)   
+def buildmenu(banner, options):
+  print(banner)
+  
 
-The first function uses data_list which is the user-inputted list. The second one also uses the same list. 
-The results of the first call is the sum of the user inputted list. The second one is also the sum of the user inputted list however since I'm using the sum() function in another function, when calling upon the second function, I actually get the average of the list. 
+  functions = {}
+  functions[0] = ["Exit"] 
+  for op in options:
+    index = len(functions)
+    functions[index] = op
+
+
+
+  
+  for key, value in functions.items():
+    print(key, '->', value[0])
+
+  
+#  number = 1 
+#  for thing in functions: 
+#    print( str(number) + " " + str(thing)
+#    number = int(number) + 1  
+
+
+
+  choice = input("What function would you like: ")
+
+  try: #try converting to integer
+    #convert to number
+    choice = int(choice)
+    if choice == 0: #exit choice, stop loop
+      return        #return means leave function
+    try:  #try to run as playground function
+      action = functions.get(choice)[1]
+      exec(open(action).read())
+    except:
+      try:  #try to run as function
+        action()
+      except:
+        print(f"Bad action: {action}")
+      #end function try
+    #end playground try
+  except ValueError: #not a number error
+    print(f"Not a number: {choice}")
+  except: #traps all other errors
+    print(f"Invalid choice: {choice}")
+
+  buildmenu(banner, options)
+  #end validation try  
+
+The Second function is the buildmen() function. It creates a menu using whatever list of functions and banner you put it in. It also contains the same code that allows you to choose whatever option you want. It take whatever you choose, and picks the corresponding value in a list of functions. It then tries to execute whatever it pulled out as a file and if that doesn't work, then it runs it as a function. This same buildmenu() function is used to make the submenus. Instead of having two functions for creating a main menu and a submenu, I just run buildmenu() with a different list of functions for the submenu. 
